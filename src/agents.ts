@@ -157,5 +157,10 @@ export const defaultAgents = [
       { name: "COPILOT_RUN_APP", value: "1" }
     ],
     sessionEnv: ["COPILOT_AGENT_SESSION_ID"]
+  },
+  {
+    id: "lingguang",
+    name: "Lingguang",
+    env: [{ name: "EXEC_FROM", value: (value) => value.length > 0 }]
   }
 ] satisfies readonly AgentDefinition[];
