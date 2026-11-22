@@ -157,5 +157,19 @@ export const defaultAgents = [
       { name: "COPILOT_RUN_APP", value: "1" }
     ],
     sessionEnv: ["COPILOT_AGENT_SESSION_ID"]
+  },
+  {
+    id: "manus",
+    name: "Manus",
+    env: [
+      {
+        name: "MANUS_ADDON_RUNTIME_SPEC_PATH",
+        value: (value) => value.length > 0
+      },
+      {
+        name: "MANUS_ADDON_RUNTIME_SPECS_REVISION",
+        value: (value) => value.length > 0
+      }
+    ]
   }
 ] satisfies readonly AgentDefinition[];
